@@ -3,12 +3,12 @@
 #### 👷 Check out what I'm currently working on
 
 
-- [druidfi/git-backupper](https://github.com/druidfi/git-backupper) - Backup Git repositories and sync them to S3 compliant storage (today)
-- [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp) - FrankenPHP Docker images (4 days ago)
-- [druidfi/stonehenge](https://github.com/druidfi/stonehenge) - Multi-project local development environment &amp; toolset on Docker (6 days ago)
+- [druidfi/stonehenge](https://github.com/druidfi/stonehenge) - Multi-project local development environment &amp; toolset on Docker (today)
+- [druidfi/git-backupper](https://github.com/druidfi/git-backupper) - Backup Git repositories and sync them to S3 compliant storage (1 day ago)
+- [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp) - FrankenPHP Docker images (5 days ago)
 - [druidfi/mautic](https://github.com/druidfi/mautic) - DruidXP variant for Mautic (1 week ago)
 - [druidfi/spell](https://github.com/druidfi/spell) - Spell to summon a new Drupal project (1 week ago)
-- [druidfi/tools](https://github.com/druidfi/tools) - Druid tools (1 week ago)
+- [druidfi/tools](https://github.com/druidfi/tools) - Druid tools (2 weeks ago)
 - [back-2-95/dotfiles](https://github.com/back-2-95/dotfiles) - These are my dotfiles for settings up my macOS from scratch. (2 weeks ago)
 - [druidfi/symfony-minor-pin](https://github.com/druidfi/symfony-minor-pin) - Composer metapackage keeping all Symfony components on one minor version line without Symfony Flex (e.g. for Renovate) (3 weeks ago)
 - [druidfi/renovate-config](https://github.com/druidfi/renovate-config) - Our share configuration presets for Renovate (3 weeks ago)
@@ -27,13 +27,13 @@
 #### 🌱 My latest PRs
 
 
-- [Update FrankenPHP to 1.14.1](https://github.com/requirecloud/frankenphp/pull/29) - `MERGED` 4 days ago - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp): FrankenPHP Docker images
+- [Update FrankenPHP to 1.14.1](https://github.com/requirecloud/frankenphp/pull/29) - `MERGED` 5 days ago - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp): FrankenPHP Docker images
 
 - [Mautic 7.2.3 update](https://github.com/druidfi/mautic/pull/28) - `MERGED` 1 week ago - [druidfi/mautic](https://github.com/druidfi/mautic): DruidXP variant for Mautic
 
-- [Find Composer auth.json in XDG config dir; document COMPOSER_AUTH](https://github.com/druidfi/tools/pull/19) - `MERGED` 1 week ago - [druidfi/tools](https://github.com/druidfi/tools): Druid tools
+- [Find Composer auth.json in XDG config dir; document COMPOSER_AUTH](https://github.com/druidfi/tools/pull/19) - `MERGED` 2 weeks ago - [druidfi/tools](https://github.com/druidfi/tools): Druid tools
 
-- [Pass host Composer auth into CLI container](https://github.com/druidfi/tools/pull/18) - `MERGED` 1 week ago - [druidfi/tools](https://github.com/druidfi/tools): Druid tools
+- [Pass host Composer auth into CLI container](https://github.com/druidfi/tools/pull/18) - `MERGED` 2 weeks ago - [druidfi/tools](https://github.com/druidfi/tools): Druid tools
 
 - [Pass host Composer auth into CLI container](https://github.com/druidfi/tools/pull/17) - `MERGED` 2 weeks ago - [druidfi/tools](https://github.com/druidfi/tools): Druid tools
 
@@ -51,7 +51,7 @@
 #### 🌱 My public gists
 
 
-- [Sandboxed Claude](https://gist.github.com/6297e848b6a49725ff875b1bac6cfea4) - 8 months ago
+- [Sandboxed Claude](https://gist.github.com/6297e848b6a49725ff875b1bac6cfea4) - 9 months ago
 
 - [Create Drupal contribution setup using Stonehenge](https://gist.github.com/ab8f16dea7ff2222966613392ee88ce3) - 2 years ago
 
