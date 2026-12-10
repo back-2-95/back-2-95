@@ -3,10 +3,10 @@
 #### 👷 Check out what I'm currently working on
 
 
-- [druidfi/stonehenge](https://github.com/druidfi/stonehenge) - Multi-project local development environment &amp; toolset on Docker (1 day ago)
-- [druidfi/git-backupper](https://github.com/druidfi/git-backupper) - Backup Git repositories and sync them to S3 compliant storage (2 days ago)
-- [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp) - FrankenPHP Docker images (6 days ago)
-- [druidfi/mautic](https://github.com/druidfi/mautic) - DruidXP variant for Mautic (1 week ago)
+- [druidfi/mautic](https://github.com/druidfi/mautic) - DruidXP variant for Mautic (today)
+- [druidfi/stonehenge](https://github.com/druidfi/stonehenge) - Multi-project local development environment &amp; toolset on Docker (2 days ago)
+- [druidfi/git-backupper](https://github.com/druidfi/git-backupper) - Backup Git repositories and sync them to S3 compliant storage (3 days ago)
+- [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp) - FrankenPHP Docker images (1 week ago)
 - [druidfi/spell](https://github.com/druidfi/spell) - Spell to summon a new Drupal project (2 weeks ago)
 - [druidfi/tools](https://github.com/druidfi/tools) - Druid tools (2 weeks ago)
 - [back-2-95/dotfiles](https://github.com/back-2-95/dotfiles) - These are my dotfiles for settings up my macOS from scratch. (2 weeks ago)
@@ -27,9 +27,11 @@
 #### 🌱 My latest PRs
 
 
-- [Update FrankenPHP to 1.14.1](https://github.com/requirecloud/frankenphp/pull/29) - `MERGED` 6 days ago - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp): FrankenPHP Docker images
+- [Mautic 7.2.4 update](https://github.com/druidfi/mautic/pull/29) - `MERGED` today - [druidfi/mautic](https://github.com/druidfi/mautic): DruidXP variant for Mautic
 
-- [Mautic 7.2.3 update](https://github.com/druidfi/mautic/pull/28) - `MERGED` 1 week ago - [druidfi/mautic](https://github.com/druidfi/mautic): DruidXP variant for Mautic
+- [Update FrankenPHP to 1.14.1](https://github.com/requirecloud/frankenphp/pull/29) - `MERGED` 1 week ago - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp): FrankenPHP Docker images
+
+- [Mautic 7.2.3 update](https://github.com/druidfi/mautic/pull/28) - `MERGED` 2 weeks ago - [druidfi/mautic](https://github.com/druidfi/mautic): DruidXP variant for Mautic
 
 - [Find Composer auth.json in XDG config dir; document COMPOSER_AUTH](https://github.com/druidfi/tools/pull/19) - `MERGED` 2 weeks ago - [druidfi/tools](https://github.com/druidfi/tools): Druid tools
 
@@ -44,8 +46,6 @@
 - [README: optimized, not authoritative, classmap in Drupal example](https://github.com/requirecloud/frankenphp/pull/27) - `MERGED` 2 weeks ago - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp): FrankenPHP Docker images
 
 - [FrankenPHP 1.14.0: PHP 8.6, drop apcu, add frankenphp-drupal images](https://github.com/requirecloud/frankenphp/pull/26) - `MERGED` 2 weeks ago - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp): FrankenPHP Docker images
-
-- [Test install.sh in GitHub Actions and a local Tart VM](https://github.com/back-2-95/dotfiles/pull/1) - `MERGED` 2 weeks ago - [back-2-95/dotfiles](https://github.com/back-2-95/dotfiles): These are my dotfiles for settings up my macOS from scratch.
 
 
 #### 🌱 My public gists
