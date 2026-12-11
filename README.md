@@ -3,15 +3,15 @@
 #### 👷 Check out what I'm currently working on
 
 
-- [druidfi/mautic](https://github.com/druidfi/mautic) - DruidXP variant for Mautic (today)
-- [druidfi/stonehenge](https://github.com/druidfi/stonehenge) - Multi-project local development environment &amp; toolset on Docker (2 days ago)
-- [druidfi/git-backupper](https://github.com/druidfi/git-backupper) - Backup Git repositories and sync them to S3 compliant storage (3 days ago)
+- [druidfi/mautic](https://github.com/druidfi/mautic) - DruidXP variant for Mautic (1 day ago)
+- [druidfi/stonehenge](https://github.com/druidfi/stonehenge) - Multi-project local development environment &amp; toolset on Docker (3 days ago)
+- [druidfi/git-backupper](https://github.com/druidfi/git-backupper) - Backup Git repositories and sync them to S3 compliant storage (4 days ago)
 - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp) - FrankenPHP Docker images (1 week ago)
 - [druidfi/spell](https://github.com/druidfi/spell) - Spell to summon a new Drupal project (2 weeks ago)
 - [druidfi/tools](https://github.com/druidfi/tools) - Druid tools (2 weeks ago)
 - [back-2-95/dotfiles](https://github.com/back-2-95/dotfiles) - These are my dotfiles for settings up my macOS from scratch. (2 weeks ago)
-- [druidfi/symfony-minor-pin](https://github.com/druidfi/symfony-minor-pin) - Composer metapackage keeping all Symfony components on one minor version line without Symfony Flex (e.g. for Renovate) (3 weeks ago)
-- [druidfi/renovate-config](https://github.com/druidfi/renovate-config) - Our share configuration presets for Renovate (3 weeks ago)
+- [druidfi/symfony-minor-pin](https://github.com/druidfi/symfony-minor-pin) - Composer metapackage keeping all Symfony components on one minor version line without Symfony Flex (e.g. for Renovate) (4 weeks ago)
+- [druidfi/renovate-config](https://github.com/druidfi/renovate-config) - Our share configuration presets for Renovate (4 weeks ago)
 - [druidfi/omen](https://github.com/druidfi/omen) - Read the clouds and detect Drupal environment (1 month ago)
 
 
@@ -27,7 +27,11 @@
 #### 🌱 My latest PRs
 
 
-- [Mautic 7.2.4 update](https://github.com/druidfi/mautic/pull/29) - `MERGED` today - [druidfi/mautic](https://github.com/druidfi/mautic): DruidXP variant for Mautic
+- [Load integration settings lazily in AltchaClient](https://github.com/druidfi/mautic-altcha-bundle/pull/13) - `OPEN` 1 day ago - [druidfi/mautic-altcha-bundle](https://github.com/druidfi/mautic-altcha-bundle): Mautic plugin adding self-hosted, privacy-friendly ALTCHA (proof-of-work CAPTCHA) to forms — no cookies, no tracking, no third-party requests
+
+- [Hotfix robrichards/xmlseclibs to 5.0.0](https://github.com/druidfi/mautic/pull/30) - `MERGED` 1 day ago - [druidfi/mautic](https://github.com/druidfi/mautic): DruidXP variant for Mautic
+
+- [Mautic 7.2.4 update](https://github.com/druidfi/mautic/pull/29) - `MERGED` 1 day ago - [druidfi/mautic](https://github.com/druidfi/mautic): DruidXP variant for Mautic
 
 - [Update FrankenPHP to 1.14.1](https://github.com/requirecloud/frankenphp/pull/29) - `MERGED` 1 week ago - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp): FrankenPHP Docker images
 
@@ -42,10 +46,6 @@
 - [Add CI result gate job as the single required check](https://github.com/requirecloud/frankenphp/pull/28) - `MERGED` 2 weeks ago - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp): FrankenPHP Docker images
 
 - [Set up the machine with mise bootstrap](https://github.com/back-2-95/dotfiles/pull/2) - `OPEN` 2 weeks ago - [back-2-95/dotfiles](https://github.com/back-2-95/dotfiles): These are my dotfiles for settings up my macOS from scratch.
-
-- [README: optimized, not authoritative, classmap in Drupal example](https://github.com/requirecloud/frankenphp/pull/27) - `MERGED` 2 weeks ago - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp): FrankenPHP Docker images
-
-- [FrankenPHP 1.14.0: PHP 8.6, drop apcu, add frankenphp-drupal images](https://github.com/requirecloud/frankenphp/pull/26) - `MERGED` 2 weeks ago - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp): FrankenPHP Docker images
 
 
 #### 🌱 My public gists
