@@ -3,10 +3,10 @@
 #### 👷 Check out what I'm currently working on
 
 
-- [druidfi/stonehenge](https://github.com/druidfi/stonehenge) - Multi-project local development environment &amp; toolset on Docker (1 day ago)
+- [druidfi/stonehenge](https://github.com/druidfi/stonehenge) - Multi-project local development environment &amp; toolset on Docker (today)
+- [druidfi/git-backupper](https://github.com/druidfi/git-backupper) - Backup Git repositories and sync them to S3 compliant storage (today)
 - [druidfi/mautic-altcha-bundle](https://github.com/druidfi/mautic-altcha-bundle) - Mautic plugin adding self-hosted, privacy-friendly ALTCHA (proof-of-work CAPTCHA) to forms — no cookies, no tracking, no third-party requests (2 days ago)
 - [druidfi/mautic](https://github.com/druidfi/mautic) - DruidXP variant for Mautic (3 days ago)
-- [druidfi/git-backupper](https://github.com/druidfi/git-backupper) - Backup Git repositories and sync them to S3 compliant storage (6 days ago)
 - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp) - FrankenPHP Docker images (1 week ago)
 - [druidfi/spell](https://github.com/druidfi/spell) - Spell to summon a new Drupal project (2 weeks ago)
 - [druidfi/tools](https://github.com/druidfi/tools) - Druid tools (2 weeks ago)
@@ -27,6 +27,8 @@
 #### 🌱 My latest PRs
 
 
+- [Continue backup when issues or comments cannot be downloaded](https://github.com/druidfi/git-backupper/pull/35) - `MERGED` today - [druidfi/git-backupper](https://github.com/druidfi/git-backupper): Backup Git repositories and sync them to S3 compliant storage
+
 - [Load integration settings lazily in AltchaClient](https://github.com/druidfi/mautic-altcha-bundle/pull/13) - `MERGED` 3 days ago - [druidfi/mautic-altcha-bundle](https://github.com/druidfi/mautic-altcha-bundle): Mautic plugin adding self-hosted, privacy-friendly ALTCHA (proof-of-work CAPTCHA) to forms — no cookies, no tracking, no third-party requests
 
 - [Hotfix robrichards/xmlseclibs to 5.0.0](https://github.com/druidfi/mautic/pull/30) - `MERGED` 3 days ago - [druidfi/mautic](https://github.com/druidfi/mautic): DruidXP variant for Mautic
@@ -44,8 +46,6 @@
 - [Pass host Composer auth into CLI container](https://github.com/druidfi/tools/pull/17) - `MERGED` 2 weeks ago - [druidfi/tools](https://github.com/druidfi/tools): Druid tools
 
 - [Add CI result gate job as the single required check](https://github.com/requirecloud/frankenphp/pull/28) - `MERGED` 3 weeks ago - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp): FrankenPHP Docker images
-
-- [Set up the machine with mise bootstrap](https://github.com/back-2-95/dotfiles/pull/2) - `OPEN` 3 weeks ago - [back-2-95/dotfiles](https://github.com/back-2-95/dotfiles): These are my dotfiles for settings up my macOS from scratch.
 
 
 #### 🌱 My public gists
