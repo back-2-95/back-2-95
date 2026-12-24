@@ -3,14 +3,14 @@
 #### 👷 Check out what I'm currently working on
 
 
-- [druidfi/mautic-altcha-bundle](https://github.com/druidfi/mautic-altcha-bundle) - Mautic plugin adding self-hosted, privacy-friendly ALTCHA (proof-of-work CAPTCHA) to forms — no cookies, no tracking, no third-party requests (5 days ago)
-- [druidfi/git-backupper](https://github.com/druidfi/git-backupper) - Backup Git repositories and sync them to S3 compliant storage (5 days ago)
-- [druidfi/mautic-bounce-webhook-bundle](https://github.com/druidfi/mautic-bounce-webhook-bundle) - Mautic plugin that handles bounce, blocked, and spam webhook callbacks from email transport providers (currently Mailjet), automatically marking contacts as Do Not Contact in Mautic. (5 days ago)
-- [druidfi/spell](https://github.com/druidfi/spell) - Spell to summon a new Drupal project (5 days ago)
-- [druidfi/stonehenge](https://github.com/druidfi/stonehenge) - Multi-project local development environment &amp; toolset on Docker (5 days ago)
-- [druidfi/mautic](https://github.com/druidfi/mautic) - DruidXP variant for Mautic (6 days ago)
-- [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp) - FrankenPHP Docker images (6 days ago)
-- [druidfi/tools](https://github.com/druidfi/tools) - Druid tools (4 weeks ago)
+- [druidfi/mautic-altcha-bundle](https://github.com/druidfi/mautic-altcha-bundle) - Mautic plugin adding self-hosted, privacy-friendly ALTCHA (proof-of-work CAPTCHA) to forms — no cookies, no tracking, no third-party requests (6 days ago)
+- [druidfi/git-backupper](https://github.com/druidfi/git-backupper) - Backup Git repositories and sync them to S3 compliant storage (6 days ago)
+- [druidfi/mautic-bounce-webhook-bundle](https://github.com/druidfi/mautic-bounce-webhook-bundle) - Mautic plugin that handles bounce, blocked, and spam webhook callbacks from email transport providers (currently Mailjet), automatically marking contacts as Do Not Contact in Mautic. (6 days ago)
+- [druidfi/spell](https://github.com/druidfi/spell) - Spell to summon a new Drupal project (6 days ago)
+- [druidfi/stonehenge](https://github.com/druidfi/stonehenge) - Multi-project local development environment &amp; toolset on Docker (6 days ago)
+- [druidfi/mautic](https://github.com/druidfi/mautic) - DruidXP variant for Mautic (1 week ago)
+- [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp) - FrankenPHP Docker images (1 week ago)
+- [druidfi/tools](https://github.com/druidfi/tools) - Druid tools (1 month ago)
 - [back-2-95/dotfiles](https://github.com/back-2-95/dotfiles) - These are my dotfiles for settings up my macOS from scratch. (1 month ago)
 - [druidfi/symfony-minor-pin](https://github.com/druidfi/symfony-minor-pin) - Composer metapackage keeping all Symfony components on one minor version line without Symfony Flex (e.g. for Renovate) (1 month ago)
 
@@ -27,23 +27,23 @@
 #### 🌱 My latest PRs
 
 
-- [Update FrankenPHP to 1.14.2](https://github.com/requirecloud/frankenphp/pull/30) - `MERGED` 6 days ago - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp): FrankenPHP Docker images
+- [Update FrankenPHP to 1.14.2](https://github.com/requirecloud/frankenphp/pull/30) - `MERGED` 1 week ago - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp): FrankenPHP Docker images
 
 - [Continue backup when issues or comments cannot be downloaded](https://github.com/druidfi/git-backupper/pull/35) - `MERGED` 1 week ago - [druidfi/git-backupper](https://github.com/druidfi/git-backupper): Backup Git repositories and sync them to S3 compliant storage
 
-- [Load integration settings lazily in AltchaClient](https://github.com/druidfi/mautic-altcha-bundle/pull/13) - `MERGED` 1 week ago - [druidfi/mautic-altcha-bundle](https://github.com/druidfi/mautic-altcha-bundle): Mautic plugin adding self-hosted, privacy-friendly ALTCHA (proof-of-work CAPTCHA) to forms — no cookies, no tracking, no third-party requests
+- [Load integration settings lazily in AltchaClient](https://github.com/druidfi/mautic-altcha-bundle/pull/13) - `MERGED` 2 weeks ago - [druidfi/mautic-altcha-bundle](https://github.com/druidfi/mautic-altcha-bundle): Mautic plugin adding self-hosted, privacy-friendly ALTCHA (proof-of-work CAPTCHA) to forms — no cookies, no tracking, no third-party requests
 
-- [Hotfix robrichards/xmlseclibs to 5.0.0](https://github.com/druidfi/mautic/pull/30) - `MERGED` 1 week ago - [druidfi/mautic](https://github.com/druidfi/mautic): DruidXP variant for Mautic
+- [Hotfix robrichards/xmlseclibs to 5.0.0](https://github.com/druidfi/mautic/pull/30) - `MERGED` 2 weeks ago - [druidfi/mautic](https://github.com/druidfi/mautic): DruidXP variant for Mautic
 
-- [Mautic 7.2.4 update](https://github.com/druidfi/mautic/pull/29) - `MERGED` 1 week ago - [druidfi/mautic](https://github.com/druidfi/mautic): DruidXP variant for Mautic
+- [Mautic 7.2.4 update](https://github.com/druidfi/mautic/pull/29) - `MERGED` 2 weeks ago - [druidfi/mautic](https://github.com/druidfi/mautic): DruidXP variant for Mautic
 
-- [Update FrankenPHP to 1.14.1](https://github.com/requirecloud/frankenphp/pull/29) - `MERGED` 2 weeks ago - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp): FrankenPHP Docker images
+- [Update FrankenPHP to 1.14.1](https://github.com/requirecloud/frankenphp/pull/29) - `MERGED` 3 weeks ago - [requirecloud/frankenphp](https://github.com/requirecloud/frankenphp): FrankenPHP Docker images
 
-- [Mautic 7.2.3 update](https://github.com/druidfi/mautic/pull/28) - `MERGED` 3 weeks ago - [druidfi/mautic](https://github.com/druidfi/mautic): DruidXP variant for Mautic
+- [Mautic 7.2.3 update](https://github.com/druidfi/mautic/pull/28) - `MERGED` 4 weeks ago - [druidfi/mautic](https://github.com/druidfi/mautic): DruidXP variant for Mautic
 
-- [Find Composer auth.json in XDG config dir; document COMPOSER_AUTH](https://github.com/druidfi/tools/pull/19) - `MERGED` 4 weeks ago - [druidfi/tools](https://github.com/druidfi/tools): Druid tools
+- [Find Composer auth.json in XDG config dir; document COMPOSER_AUTH](https://github.com/druidfi/tools/pull/19) - `MERGED` 1 month ago - [druidfi/tools](https://github.com/druidfi/tools): Druid tools
 
-- [Pass host Composer auth into CLI container](https://github.com/druidfi/tools/pull/18) - `MERGED` 4 weeks ago - [druidfi/tools](https://github.com/druidfi/tools): Druid tools
+- [Pass host Composer auth into CLI container](https://github.com/druidfi/tools/pull/18) - `MERGED` 1 month ago - [druidfi/tools](https://github.com/druidfi/tools): Druid tools
 
 - [Pass host Composer auth into CLI container](https://github.com/druidfi/tools/pull/17) - `MERGED` 1 month ago - [druidfi/tools](https://github.com/druidfi/tools): Druid tools
 
